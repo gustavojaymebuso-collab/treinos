@@ -1,0 +1,17 @@
+{
+  "id": "./index.html",
+  "name": "Híbrido Premium — força e corrida",
+  "short_name": "Híbrido",
+  "description": "Planejamento e acompanhamento integrado de musculação e corrida.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef0f2",
+  "theme_color": "#1f5fc4",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

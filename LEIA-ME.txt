@@ -1,0 +1,17 @@
+HÍBRIDO PREMIUM — PACOTE PARA GITHUB + STREAMLIT
+
+1. Envie TODOS os arquivos e pastas deste pacote para a raiz de um repositório GitHub.
+2. No Streamlit Community Cloud, crie um app selecionando esse repositório e app.py.
+3. Escolha um nome para o endereço nome-escolhido.streamlit.app e publique.
+4. Abra o endereço HTTPS no navegador do celular e faça um teste de registro.
+
+IMPORTANTE SOBRE SEUS REGISTROS ANTIGOS
+Antes de migrar, abra a versão anterior e exporte o backup JSON em Dados > Backup & Exportação. Na versão publicada, importe o JSON em Dados. O armazenamento do navegador é separado por domínio.
+
+COMO OS DADOS SÃO SALVOS
+Os treinos são guardados no aparelho/navegador usando localStorage e IndexedDB. Fechar e reabrir o mesmo endereço no mesmo navegador deve manter os dados. Esta versão NÃO sincroniza dados entre dispositivos e NÃO usa banco de dados em nuvem. Exporte backups JSON regularmente.
+
+O QUE É O APP.PY
+O app.py é o ponto de entrada Python solicitado pelo Streamlit. A interface interativa permanece em static/index.html (HTML/CSS/JavaScript) para preservar os recursos existentes. O Python habilita a hospedagem estática e redireciona o endereço principal para a aplicação web em tela inteira.
+
+Consulte README.md para instruções completas.
